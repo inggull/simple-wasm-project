@@ -1,0 +1,11 @@
+[package]
+name = "add"
+version = "0.1.0"
+authors = ["JunseopWeon <weonjs2129@gmail.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/JunseopWeon/simple-wasm-project"
+description = "A simple WebAssembly project"
+
+[lib]
+crate-type = ["cdylib"]
